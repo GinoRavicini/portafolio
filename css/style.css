@@ -616,3 +616,26 @@ footer a:hover {
         animation-duration: 0.01ms !important;
     }
 }
+
+/* Overlay con desplazamiento para proyectos con más contenido */
+.project-overlay-scroll {
+    overflow-y: auto;
+    justify-content: flex-start;
+    padding: 25px 20px;
+    scrollbar-width: thin;
+    scrollbar-color: #6c3bff #1c1c24;
+}
+
+/* Personalización de la barra en Chrome y Edge */
+.project-overlay-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.project-overlay-scroll::-webkit-scrollbar-thumb {
+    background: #6c3bff;
+    border-radius: 10px;
+}
+
+.project-overlay-scroll::-webkit-scrollbar-track {
+    background: #1c1c24;
+}
